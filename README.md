@@ -3,7 +3,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,45:090979,100:00D4FF&height=205&section=header&text=ishuowang&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=37&desc=RESEARCH%20%C2%B7%20SECURITY%20%C2%B7%20ENGINEERING&descAlignY=60&descSize=17" alt="Cyber gradient header" />
 
 <a href="https://github.com/ishuowang">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=00D9F5&center=true&vCenter=true&width=780&lines=AI+%2F+ML+Research;Security+%26+CTF;Developer+Tools;Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat" alt="Typing introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1100&color=00D9F5&center=true&vCenter=true&width=780&lines=AI+%2F+ML+Research;Security+%26+CTF;Self-hosted+Systems;Developer+Tools;Build+%E2%86%92+Break+%E2%86%92+Learn+%E2%86%92+Repeat" alt="Typing introduction" />
 </a>
 
 <br />
@@ -34,6 +34,36 @@ method : understand deeply → build simply
 status : always exploring
 ~~~
 
+## 🎧 New project · Miusix
+
+<div align="center">
+
+<a href="https://github.com/ishuowang/miusix">
+  <img width="96%" src="https://raw.githubusercontent.com/ishuowang/miusix/main/docs/images/miusix-web.png" alt="Miusix self-hosted music player for Web, iOS and Android" />
+</a>
+
+### [MIUSIX — own the player, own the server](https://github.com/ishuowang/miusix)
+
+**Self-hosted music server and tactile cross-platform player for Web, iOS, and Android.**
+
+Search through a provider adapter, cache authorized media with yt-dlp, stream it from your own Fastify server, expose it through Cloudflare Tunnel, and deploy the React experience with Vercel.
+
+[![Miusix](https://img.shields.io/badge/OPEN_Miusix-FF5A3C?style=for-the-badge&logo=applemusic&logoColor=white)](https://github.com/ishuowang/miusix)
+[![Live](https://img.shields.io/badge/LIVE_PLAYER-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://miusix.vercel.app)
+[![Stack](https://img.shields.io/badge/React_·_Expo_·_Fastify_·_yt--dlp-172026?style=for-the-badge)](https://github.com/ishuowang/miusix#how-the-pieces-connect)
+
+</div>
+
+```mermaid
+flowchart LR
+    Web["Web · Vercel"] --> Edge["Cloudflare Tunnel"]
+    Mobile["iOS / Android"] --> Edge
+    Edge --> API["Self-hosted Fastify API"]
+    API --> DB[("Supabase / PostgreSQL")]
+    API --> Media[("Private media storage")]
+    API --> YT["yt-dlp provider adapter"]
+```
+
 ## 🔬 Research highlight
 
 ### [SaTaNet — Structure-aware & Texture-aware Network](https://github.com/ishuowang/SaTaNet)
@@ -49,6 +79,7 @@ An end-to-end network for **cephalometric landmark localization**, designed to c
 
 | Project | What it explores | Signal |
 | :-- | :-- | :-- |
+| [Miusix](https://github.com/ishuowang/miusix) | Self-hosted music server and tactile Web/iOS/Android player | React · Expo · Fastify · yt-dlp |
 | [SaTaNet](https://github.com/ishuowang/SaTaNet) | Medical-image landmark localization with deep learning | PyTorch · Research |
 | [PowerTray](https://github.com/ishuowang/PowerTray) | A lightweight translation-focused desktop utility | Tooling · Desktop |
 | [pacman-ctf](https://github.com/ishuowang/pacman-ctf) | Python 3 AI-agent playground based on Berkeley CS188 | AI Agents · Search |

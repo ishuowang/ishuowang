@@ -11,6 +11,7 @@ Research-minded builder working across **AI / ML**, **security**, and
 
 [![GitHub](https://img.shields.io/badge/GitHub-ishuowang-181717?style=flat-square&logo=github)](https://github.com/ishuowang)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6093--6378-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6093-6378)
+[![爱发电](https://img.shields.io/badge/Support-爱发电-946CE6?style=flat-square)](https://ifdian.net/a/burienchow)
 
 </div>
 
@@ -69,50 +70,15 @@ Research-minded builder working across **AI / ML**, **security**, and
 
 <p align="right"><a href="https://github.com/ishuowang?tab=repositories">All repositories →</a></p>
 
-## Articles & research · 文章与研究
+## Publications · 论文
 
-### Does Source Data Harm Adaptation? A Mixed-Supervised Degradation-Aware Framework
+- **[Does Source Data Harm Adaptation? A Mixed-Supervised Degradation-Aware Framework](https://doi.org/10.1109/TMM.2026.3702500)** — *IEEE Transactions on Multimedia*, 2026 · `domain adaptation` `computer vision`
 
-**IEEE Transactions on Multimedia, 2026**
+- **[SaTaNet: Structure-aware and Texture-aware end-to-end Network for cephalometric landmark localization on a new large dataset](https://doi.org/10.1016/j.bspc.2026.110900)** — *Biomedical Signal Processing and Control*, 2026 · `medical imaging` `deep learning` · [Code](https://github.com/ishuowang/SaTaNet)
 
-A mixed-supervised domain-adaptation framework that studies and mitigates
-source-induced degradation during adaptation.
+- **[Identification and Detection of Surface Defects of Outer Package Printed Matter Based on Machine Vision](https://doi.org/10.7584/JKTAPPI.2020.04.52.2.3)** — *Journal of Korea Technical Association of The Pulp and Paper Industry*, 2020 · `machine vision` `defect detection`
 
-<code>domain adaptation</code> <code>semi-supervised learning</code> <code>computer vision</code>
-
-[Read the paper](https://doi.org/10.1109/TMM.2026.3702500)
-· [ORCID record](https://orcid.org/0000-0001-6093-6378)
-
----
-
-### SaTaNet: Structure-aware and Texture-aware end-to-end Network for cephalometric landmark localization on a new large dataset
-
-**Biomedical Signal Processing and Control, 2026** · Article 110900
-
-An end-to-end landmark localization method that combines global anatomical
-structure with local, landmark-specific texture information.
-
-<code>cephalometric landmark localization</code> <code>deep learning</code> <code>medical imaging</code>
-
-[Read the paper](https://doi.org/10.1016/j.bspc.2026.110900)
-· [Browse the implementation](https://github.com/ishuowang/SaTaNet)
-· [ORCID record](https://orcid.org/0000-0001-6093-6378)
-
----
-
-### Identification and Detection of Surface Defects of Outer Package Printed Matter Based on Machine Vision
-
-**Journal of Korea Technical Association of The Pulp and Paper Industry, 2020** · 52(2), 3–11
-
-A machine-vision pipeline for identifying surface defects in outer-package
-printed matter through image preprocessing and differential matching.
-
-<code>machine vision</code> <code>defect detection</code> <code>image processing</code>
-
-[Read the paper](https://doi.org/10.7584/JKTAPPI.2020.04.52.2.3)
-· [ORCID record](https://orcid.org/0000-0001-6093-6378)
-
----
+<p align="right"><a href="https://orcid.org/0000-0001-6093-6378">Complete publication record →</a></p>
 
 <p align="center">
   <sub>Understand deeply · Build simply · Keep exploring</sub>

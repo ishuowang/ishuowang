@@ -57,13 +57,17 @@ Research-minded builder working across **AI / ML**, **security**, and
       <p><a href="https://github.com/ishuowang/PowerTray">Repository ↗</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ishuowang/pacman-ctf">
-        <img src="./assets/pacman.svg" width="48" align="left" alt="pacman-ctf logo" />
+      <a href="https://github.com/ishuowang/disin">
+        <img src="./assets/disin.svg" width="48" align="left" alt="Disin logo" />
       </a>
-      <h3>&nbsp;pacman-ctf</h3>
-      <p>A Python 3 AI-agent playground based on Berkeley CS188: search, planning, adversarial reasoning, and experiments.</p>
-      <p><code>AI agents</code> <code>search</code> <code>Python</code></p>
-      <p><a href="https://github.com/ishuowang/pacman-ctf">Repository ↗</a></p>
+      <h3>&nbsp;Disin</h3>
+      <p>A living archive of interface styles, reusable design tokens, and interactive component studies.</p>
+      <p><code>design system</code> <code>React</code> <code>skeuomorphic</code></p>
+      <p>
+        <a href="https://github.com/ishuowang/disin">Repository ↗</a>
+        ·
+        <a href="https://disin.vercel.app">Live gallery ↗</a>
+      </p>
     </td>
   </tr>
 </table>

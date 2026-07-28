@@ -71,6 +71,20 @@ Research-minded builder working across **AI / ML**, **security**, and
 
 ## Articles & research · 文章与研究
 
+### Does Source Data Harm Adaptation? A Mixed-Supervised Degradation-Aware Framework
+
+**IEEE Transactions on Multimedia, 2026**
+
+A mixed-supervised domain-adaptation framework that studies and mitigates
+source-induced degradation during adaptation.
+
+<code>domain adaptation</code> <code>semi-supervised learning</code> <code>computer vision</code>
+
+[Read the paper](https://doi.org/10.1109/TMM.2026.3702500)
+· [ORCID record](https://orcid.org/0000-0001-6093-6378)
+
+---
+
 ### SaTaNet: Structure-aware and Texture-aware end-to-end Network for cephalometric landmark localization on a new large dataset
 
 **Biomedical Signal Processing and Control, 2026** · Article 110900
@@ -78,10 +92,24 @@ Research-minded builder working across **AI / ML**, **security**, and
 An end-to-end landmark localization method that combines global anatomical
 structure with local, landmark-specific texture information.
 
-`cephalometric landmark localization` `deep learning` `medical imaging`
+<code>cephalometric landmark localization</code> <code>deep learning</code> <code>medical imaging</code>
 
 [Read the paper](https://doi.org/10.1016/j.bspc.2026.110900)
 · [Browse the implementation](https://github.com/ishuowang/SaTaNet)
+· [ORCID record](https://orcid.org/0000-0001-6093-6378)
+
+---
+
+### Identification and Detection of Surface Defects of Outer Package Printed Matter Based on Machine Vision
+
+**Journal of Korea Technical Association of The Pulp and Paper Industry, 2020** · 52(2), 3–11
+
+A machine-vision pipeline for identifying surface defects in outer-package
+printed matter through image preprocessing and differential matching.
+
+<code>machine vision</code> <code>defect detection</code> <code>image processing</code>
+
+[Read the paper](https://doi.org/10.7584/JKTAPPI.2020.04.52.2.3)
 · [ORCID record](https://orcid.org/0000-0001-6093-6378)
 
 ---

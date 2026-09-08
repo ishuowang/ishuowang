@@ -20,7 +20,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
 <table>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/agent-role-hub"><img src="./assets/rolehub.svg" width="48" alt="Agent Role Hub logo" /></a>
+      <a href="https://github.com/ishuowang/agent-role-hub"><img src="./assets/rolehub.svg" width="48" height="48" alt="Agent Role Hub logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/agent-role-hub">Agent Role Hub</a></strong><br />
@@ -31,7 +31,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/dsh-agent-team-room"><img src="./assets/agent-team-room.svg" width="48" alt="Agent Team Room logo" /></a>
+      <a href="https://github.com/ishuowang/dsh-agent-team-room"><img src="./assets/agent-team-room.svg" width="48" height="48" alt="Agent Team Room logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/dsh-agent-team-room">Agent Team Room</a></strong><br />
@@ -42,7 +42,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/miusix"><img src="./assets/miusix.svg" width="48" alt="Miusix logo" /></a>
+      <a href="https://github.com/ishuowang/miusix"><img src="./assets/miusix.svg" width="48" height="48" alt="Miusix logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/miusix">Miusix</a></strong><br />
@@ -53,7 +53,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/linkix"><img src="./assets/linkix.svg" width="48" alt="Linkix logo" /></a>
+      <a href="https://github.com/ishuowang/linkix"><img src="./assets/linkix.svg" width="48" height="48" alt="Linkix logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/linkix">Linkix</a></strong><br />
@@ -64,7 +64,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/disin"><img src="./assets/disin.svg" width="48" alt="Disin logo" /></a>
+      <a href="https://github.com/ishuowang/disin"><img src="./assets/disin.svg" width="48" height="48" alt="Disin logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/disin">Disin</a></strong><br />
@@ -75,7 +75,7 @@ Building agent infrastructure, developer tools, self-hosted products, and practi
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/ishuowang/SaTaNet"><img src="./assets/satanet.svg" width="48" alt="SaTaNet logo" /></a>
+      <a href="https://github.com/ishuowang/SaTaNet"><img src="./assets/satanet.svg" width="48" height="48" alt="SaTaNet logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/ishuowang/SaTaNet">SaTaNet</a></strong><br />
@@ -95,7 +95,7 @@ Focused upstream fixes around correctness, edge cases, and developer experience.
 <table>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/emilk/egui"><img src="https://raw.githubusercontent.com/emilk/egui/57160f5e9e82c9683a6fe2dfb8feb8d7b2c85c7a/crates/eframe/data/icon.png" width="46" alt="egui logo" /></a>
+      <a href="https://github.com/emilk/egui"><img src="https://raw.githubusercontent.com/emilk/egui/57160f5e9e82c9683a6fe2dfb8feb8d7b2c85c7a/crates/eframe/data/icon.png" width="46" height="46" alt="egui logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/emilk/egui">egui</a></strong> · <code>Contributor</code><br />
@@ -108,7 +108,7 @@ Focused upstream fixes around correctness, edge cases, and developer experience.
       <a href="https://github.com/anomalyco/opencode">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anomalyco/opencode/ecbc6ccac85b3e8087b6445e584318419b9e2b34/packages/console/app/src/asset/brand/opencode-logo-dark-square.svg" />
-          <img src="https://raw.githubusercontent.com/anomalyco/opencode/ecbc6ccac85b3e8087b6445e584318419b9e2b34/packages/console/app/src/asset/brand/opencode-logo-light-square.svg" width="46" alt="OpenCode logo" />
+          <img src="https://raw.githubusercontent.com/anomalyco/opencode/ecbc6ccac85b3e8087b6445e584318419b9e2b34/packages/console/app/src/asset/brand/opencode-logo-light-square.svg" width="46" height="46" alt="OpenCode logo" />
         </picture>
       </a>
     </td>
@@ -120,7 +120,7 @@ Focused upstream fixes around correctness, edge cases, and developer experience.
   </tr>
   <tr>
     <td width="64" align="center">
-      <a href="https://github.com/NousResearch/hermes-agent"><img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/6e2b8e070d28b1a3381a3fb290b6b8d6cce13cef/apps/desktop/assets/icon.png" width="46" alt="Hermes Agent logo" /></a>
+      <a href="https://github.com/NousResearch/hermes-agent"><img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/6e2b8e070d28b1a3381a3fb290b6b8d6cce13cef/apps/desktop/assets/icon.png" width="46" height="46" alt="Hermes Agent logo" /></a>
     </td>
     <td>
       <strong><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a></strong> · <code>PRs in review</code><br />

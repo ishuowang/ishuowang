@@ -74,6 +74,14 @@ Research-minded builder working across **AI / ML**, **security**, and
 
 <p align="right"><a href="https://github.com/ishuowang?tab=repositories">All repositories →</a></p>
 
+## Open Source Contributions · 开源贡献
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| **[egui](https://github.com/emilk/egui)** | Color-picker correctness and viewport safe-area handling | `Contributor` · [#8483 merged](https://github.com/emilk/egui/pull/8483) · [#8484 in review](https://github.com/emilk/egui/pull/8484) |
+| **[OpenCode](https://github.com/anomalyco/opencode)** | RFC 9110-compliant proxy header forwarding | `Contributing` · [#47771 in review](https://github.com/anomalyco/opencode/pull/47771) |
+| **[Hermes Agent](https://github.com/NousResearch/hermes-agent)** | Robust output limits and live voice-submit state | `Contributing` · [#104998](https://github.com/NousResearch/hermes-agent/pull/104998) · [#105509](https://github.com/NousResearch/hermes-agent/pull/105509) in review |
+
 ## Publications · 论文
 
 - **[Does Source Data Harm Adaptation? A Mixed-Supervised Degradation-Aware Framework](https://doi.org/10.1109/TMM.2026.3702500)** — *IEEE Transactions on Multimedia*, 2026 · `domain adaptation` `computer vision`

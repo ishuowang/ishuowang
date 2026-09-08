@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Linkix">
+  <rect width="64" height="64" rx="16" fill="#f3efe7"/>
+  <path d="M27.5 38.5 23 43a9 9 0 0 1-12.7-12.7l8-8A9 9 0 0 1 31 22" fill="none" stroke="#201f1b" stroke-width="5" stroke-linecap="round"/>
+  <path d="m36.5 25.5 4.5-4.5a9 9 0 1 1 12.7 12.7l-8 8A9 9 0 0 1 33 42" fill="none" stroke="#201f1b" stroke-width="5" stroke-linecap="round"/>
+  <path d="m23 41 18-18" stroke="#df6f4b" stroke-width="5" stroke-linecap="round"/>
+</svg>
